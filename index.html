@@ -3,32 +3,32 @@
 <style>
 body{font-family:system-ui,"Noto Sans Bengali","Noto Sans",sans-serif;margin:0;background:#f7f7f5;color:#1a1a1a}
 header{padding:24px 20px;background:#fff;border-bottom:1px solid #ddd}
-h1{margin:0 0 6px;font-size:22px}.sub{color:#555;font-size:14px;max-width:860px}
-main{max-width:1100px;margin:0 auto;padding:16px 20px}
+h1{margin:0 0 6px;font-size:22px}.sub{color:#555;font-size:14px;max-width:960px}
+main{max-width:1400px;margin:0 auto;padding:16px 20px}
 .bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 input{flex:1;min-width:220px;padding:10px;border:1px solid #bbb;border-radius:6px;font-size:15px}
 button{padding:10px 14px;border:1px solid #bbb;background:#fff;border-radius:6px;cursor:pointer}
 .stats{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}.stat{background:#fff;border:1px solid #ddd;border-radius:8px;padding:10px 14px;font-size:14px}
 .q{font-size:18px;font-weight:600;margin:14px 0 8px}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:800px){.cols{grid-template-columns:1fr}}
+.cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}@media(max-width:900px){.cols{grid-template-columns:1fr}}
 .col{background:#fff;border:1px solid #ddd;border-radius:8px;padding:12px;white-space:pre-wrap;line-height:1.55;font-size:15px}
 .col h3{margin:0 0 8px;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:#666}
-.after h3{color:#0a6b3a}.note{font-size:13px;color:#666;margin-top:14px}
+.after h3{color:#0a6b3a}.afterv2 h3{color:#8a4b00}.note{font-size:13px;color:#666;margin-top:14px}
 </style></head><body>
 <header><h1>Assamese instruction dataset: before vs after Adaption</h1>
-<div class="sub">330 Assamese prompt/answer pairs. Left: machine-translated seed from Dolly 15k (CC BY-SA 3.0). Right: answer improved with Adaption. Pick a random row or search by word.</div></header>
+<div class="sub">330 Assamese prompt/answer pairs. Column 1: machine-translated seed from Dolly 15k (CC BY-SA 3.0). Column 2: Adaption v1 (fuller answers). Column 3: Adaption v2 (strict faithfulness: shorter, Assamese script only). Pick a random row or search by word.</div></header>
 <main>
-<div class="stats"><div class="stat">Adaption quality score: <b>5.0 to 5.1</b> (grade D to C)</div><div class="stat">Average answer: <b>43 to 176 words</b></div><div class="stat">Rows: <b>330</b></div></div>
+<div class="stats"><div class="stat">Adaption quality score: <b>5.0 → 5.1 (v1), 4.9 (v2)</b></div><div class="stat">Average answer: <b>43 → 176 words (v1), 38 (v2)</b></div><div class="stat">Numbers from source kept: <b>319/325 → 217 (v1), 86 (v2)</b></div><div class="stat">Rows: <b>330</b> (+50 held out)</div></div>
 <div class="bar"><input id="s" placeholder="Search a prompt (Assamese or English word)"><button id="r">Random row</button><button id="p">Previous</button><button id="n">Next</button><span id="c" style="align-self:center;font-size:14px;color:#555"></span></div>
 <div class="q" id="q"></div>
-<div class="cols"><div class="col"><h3>Before (machine-translated seed)</h3><div id="b"></div></div><div class="col after"><h3>After (Adaption)</h3><div id="a"></div></div></div>
-<p class="note">Limitations: small score gain; after-answers are longer, may mix English terms in brackets, and were not fully reviewed by a native speaker or fact-checked row by row.</p>
+<div class="cols"><div class="col"><h3>Before (machine-translated seed)</h3><div id="b"></div></div><div class="col after"><h3>After v1 (Adaption, detailed)</h3><div id="a"></div></div><div class="col afterv2"><h3>After v2 (Adaption, strict)</h3><div id="a2"></div></div></div>
+<p class="note">Honest limitations: v1 answers are fuller but drift from the source (facts, numbers and lists change) and add English glosses in brackets. v2 keeps the script pure and the length close to the original but drops more source facts. Not fully reviewed by a native speaker; not fact-checked row by row. Details in the repo README.</p>
 </main>
 <script>
 let R=[],V=[],i=0;const $=id=>document.getElementById(id);
-function show(){if(!V.length){$('q').textContent='No match';$('b').textContent='';$('a').textContent='';$('c').textContent='0';return}
-i=(i+V.length)%V.length;const x=V[i];$('q').textContent=x.prompt;$('b').textContent=x.before;$('a').textContent=x.after;$('c').textContent=(i+1)+' / '+V.length}
-fetch('13-rows.json').then(r=>r.json()).then(d=>{R=d;V=R;show()});
+function show(){if(!V.length){$('q').textContent='No match';$('b').textContent='';$('a').textContent='';$('a2').textContent='';$('c').textContent='0';return}
+i=(i+V.length)%V.length;const x=V[i];$('q').textContent=x.prompt;$('b').textContent=x.before;$('a').textContent=x.after;$('a2').textContent=x.after_v2||'';$('c').textContent=(i+1)+' / '+V.length}
+fetch('rows.json').then(r=>r.json()).then(d=>{R=d;V=R;show()});
 $('s').oninput=e=>{const t=e.target.value.trim().toLowerCase();V=t?R.filter(x=>x.prompt.toLowerCase().includes(t)):R;i=0;show()};
 $('r').onclick=()=>{i=Math.floor(Math.random()*V.length);show()};$('n').onclick=()=>{i++;show()};$('p').onclick=()=>{i--;show()};
 </script></body></html>
