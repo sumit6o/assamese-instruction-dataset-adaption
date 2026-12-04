@@ -10,7 +10,7 @@ Assamese has very little instruction-tuning data. Most general-purpose assistant
 2. The English prompt and answer were machine-translated to Assamese (Google Translate, unofficial endpoint). The raw seed is kept as is, so the baseline is a typical machine-translated dataset.
 3. 330 rows were uploaded to Adaption as an instruction dataset (prompt, completion), same size (no expansion).
 4. Adaption recipes: House Special + Hallucination mitigation, with a custom blueprint asking for natural, fluent Assamese, factual accuracy, no literal machine-translation wording, names/numbers/dates unchanged, detailed answers.
-5. Export: `assamese_adapted_330.csv` with columns prompt, completion (before), enhanced_prompt, enhanced_completion (after). Seed with the English originals: `seed_machine_translated_with_english.csv` (the script `build_seed.py` rebuilds it).
+5. Export: `13-rows.json` holds all 330 rows with fields id, prompt, before (the machine-translated seed answer) and after (Adaption enhanced answer). The prompts were not changed by Adaption. (The file name has a stray `13-` prefix from the upload tool.) `build_seed.py` rebuilds the seed from Dolly 15k.
 50 of the 380 translated rows are held back in `heldout_test_50.csv` as a test set for anyone who trains on the data. No model was trained for this entry.
 
 ## Data source and licence
@@ -37,7 +37,7 @@ Adaption dataset ID of the improved version: fe927320-812e-4fe9-8308-d62ebd4c204
 - No model training was done (optional in the challenge).
 
 ## Demo
-Live demo page: https://sumit6o.github.io/assamese-instruction-dataset-adaption/ . Browse all 330 questions and see the before answer next to the Adaption answer. Searchable, with a random-row button. (Page source: `index.html`, data: `rows.json`.)
+Live demo page: https://sumit6o.github.io/assamese-instruction-dataset-adaption/ . Browse all 330 questions and see the before answer next to the Adaption answer. Searchable, with a random-row button. (Page source: `index.html`, data: `13-rows.json`.)
 
 ## Members
 Sumit Debnath.
