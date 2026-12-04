@@ -28,7 +28,7 @@ button{padding:10px 14px;border:1px solid #bbb;background:#fff;border-radius:6px
 let R=[],V=[],i=0;const $=id=>document.getElementById(id);
 function show(){if(!V.length){$('q').textContent='No match';$('b').textContent='';$('a').textContent='';$('a2').textContent='';$('c').textContent='0';return}
 i=(i+V.length)%V.length;const x=V[i];$('q').textContent=x.prompt;$('b').textContent=x.before;$('a').textContent=x.after;$('a2').textContent=x.after_v2||'';$('c').textContent=(i+1)+' / '+V.length}
-fetch('rows.json').then(r=>r.json()).then(d=>{R=d;V=R;show()});
+fetch('13-rows.json').then(r=>r.json()).then(d=>{R=d;V=R;show()});
 $('s').oninput=e=>{const t=e.target.value.trim().toLowerCase();V=t?R.filter(x=>x.prompt.toLowerCase().includes(t)):R;i=0;show()};
 $('r').onclick=()=>{i=Math.floor(Math.random()*V.length);show()};$('n').onclick=()=>{i++;show()};$('p').onclick=()=>{i--;show()};
 </script></body></html>
