@@ -1,0 +1,195 @@
+dolly_id,category,prompt_en,completion_en,prompt,completion
+5388,open_qa,What is the oldest ballpark in Major League Baseball?,"The oldest ballpark in Major League Baseball is Fenway Park in Boston, which was build in 1912.",মেজৰ লীগ বেছবলৰ আটাইতকৈ পুৰণি বলপাৰ্কটো কি?,"মেজৰ লীগ বেছবলৰ আটাইতকৈ পুৰণি বলপাৰ্ক হৈছে বষ্টনৰ ফেনৱে পাৰ্ক, যিটো ১৯১২ চনত নিৰ্মাণ কৰা হৈছিল।"
+13512,brainstorming,What types of things can be plugged in and powered by electricity?,"A hairdryer, television, computer and fridge are all examples of things that can be plugged in and powered by electricity.",কি ধৰণৰ বস্তু প্লাগ ইন কৰি বিদ্যুতৰ দ্বাৰা চালিত কৰিব পাৰি?,"হেয়াৰ ড্ৰাইয়াৰ, টেলিভিছন, কম্পিউটাৰ আৰু ফ্ৰীজ এই সকলোবোৰেই প্লাগ ইন কৰি বিদ্যুতৰ দ্বাৰা চালিত কৰিব পৰা বস্তুৰ উদাহৰণ।"
+14306,brainstorming,What's the most impressive thing happened in the world since you were born?,The day that I was born is just like yesterday and the most impressive thing I saw is that people never learned from history.,জন্মৰ পিছৰে পৰা পৃথিৱীৰ আটাইতকৈ আকৰ্ষণীয় কামটো কি হৈছিল?,মোৰ জন্ম হোৱা দিনটো ঠিক কালিৰ দৰেই আৰু আটাইতকৈ আকৰ্ষণীয় কথাটো হ’ল মানুহে কেতিয়াও ইতিহাসৰ পৰা শিকিব পৰা নাছিল।
+3529,general_qa,Why is Manchester United the best football team in England?,Manchester United is the most successful club in England because they have won the most domestic trophies and have the largest fan base in the world,ইংলেণ্ডৰ শ্ৰেষ্ঠ ফুটবল দল কিয় মানচেষ্টাৰ ইউনাইটেড?,মানচেষ্টাৰ ইউনাইটেড ইংলেণ্ডৰ আটাইতকৈ সফল ক্লাব কাৰণ তেওঁলোকে সৰ্বাধিক ঘৰুৱা ট্ৰফী লাভ কৰিছে আৰু বিশ্বৰ ভিতৰতে সৰ্বাধিক অনুৰাগীৰ ভিত্তি আছে
+8449,open_qa,When was the United States officially recognized as an independent nation?,"The United Kingdom officially recognized the US as an independent nation on September 3, 1783.",আমেৰিকাক আনুষ্ঠানিকভাৱে কেতিয়া স্বাধীন ৰাষ্ট্ৰ হিচাপে স্বীকৃতি দিয়া হৈছিল?,১৭৮৩ চনৰ ৩ ছেপ্টেম্বৰত যুক্তৰাজ্যই আমেৰিকাক স্বাধীন ৰাষ্ট্ৰ হিচাপে আনুষ্ঠানিকভাৱে স্বীকৃতি দিয়ে।
+10206,brainstorming,How to manage a high performance team?,"Create a supportive environment
+Encourage innovation
+Acknowledge and learn from conflict
+Assign specific tasks
+Create incentives
+Foster independence",উচ্চ প্ৰদৰ্শনকাৰী দল কেনেকৈ পৰিচালনা কৰিব?,"সহায়ক পৰিৱেশ সৃষ্টি কৰক
+উদ্ভাৱনক উৎসাহিত কৰা
+সংঘাতৰ পৰা স্বীকাৰ কৰক আৰু শিকিব
+নিৰ্দিষ্ট কাম নিযুক্ত কৰক
+প্ৰৰোচনা সৃষ্টি কৰক
+স্বাধীনতাক লালন-পালন কৰা"
+14432,creative_writing,Why do I have a belly button?,"When we were a baby we were connected to our mother through an umbilical cord that provided food, water and nutrients to help us grow. The belly button is the spot where the cord was once attached from.",মোৰ পেটৰ বুটাম কিয় আছে?,"আমি যেতিয়া কেঁচুৱা আছিলো তেতিয়া আমি নাভিৰ ৰছীৰে মাতৃৰ সৈতে সংযোগ স্থাপন কৰিছিলো যিয়ে আমাৰ বৃদ্ধিত সহায়ক হোৱাকৈ খাদ্য, পানী আৰু পুষ্টিকৰ উপাদানৰ যোগান ধৰিছিল। বেলি বুটাম হ’ল সেই ঠাই য’ৰ পৰা এসময়ত ৰছীডাল সংলগ্ন কৰা হৈছিল।"
+10186,general_qa,Why do teenagers disappoint their parents?,"Teenagers by definition are going through a process of maturation and individuation. They are finding their true self, distinct from their parents who have been their role model since infancy. Part of this process requires pushing boundaries set by parents. Parents often interpret this as disobedience and are disappointed. In fact teenagers who seem to be disappointing their parents are merely going through the healthy process of self identification.",কিশোৰ-কিশোৰীসকলে পিতৃ-মাতৃক কিয় নিৰাশ কৰে?,"সংজ্ঞা অনুসৰি কিশোৰ-কিশোৰীসকলে পৰিপক্কতা আৰু ব্যক্তিগতকৰণৰ প্ৰক্ৰিয়াৰ মাজেৰে পাৰ হৈ আহিছে। শৈশৱৰ পৰাই আদৰ্শ হৈ থকা পিতৃ-মাতৃৰ পৰা পৃথক নিজৰ প্ৰকৃত স্বৰূপটো বিচাৰি পাইছে। এই প্ৰক্ৰিয়াৰ এটা অংশত অভিভাৱকে নিৰ্ধাৰণ কৰা সীমাবদ্ধতাক ঠেলি দিয়াৰ প্ৰয়োজন হয়। অভিভাৱকসকলে ইয়াক প্ৰায়ে অবাধ্যতা বুলি ব্যাখ্যা কৰে আৰু হতাশ হয়। আচলতে যিসকল কিশোৰে পিতৃ-মাতৃক হতাশ কৰা যেন লাগে, তেওঁলোকে কেৱল আত্মপৰিচয়ৰ সুস্থ প্ৰক্ৰিয়াটোৰ মাজেৰেই পাৰ হৈ গৈছে।"
+6821,brainstorming,What is the best way to earn money on the side?,"Sell your unused belongings.
+Buy, refurbish and then sell other peoples' belongings for a profit.
+Tutor primary school students as the curriculum should be fairly straightforward and the main value-add is being present to guide children on school subjects or on homework.
+Turn your hobby into a business.
+Start your own website or blog and earn money through selling advertising on your website or blog.
+If you are a dog owner, start a dog walking business.",কাষত টকা উপাৰ্জনৰ সৰ্বোত্তম উপায় কি?,"আপোনাৰ অব্যৱহৃত সামগ্ৰী বিক্ৰী কৰক।
+লাভৰ বাবে আন মানুহৰ সামগ্ৰী কিনা, নতুনকৈ সজাই পৰাই তোলা আৰু তাৰ পিছত বিক্ৰী কৰা।
+প্ৰাথমিক বিদ্যালয়ৰ ছাত্ৰ-ছাত্ৰীক টিউচন দিয়ক কাৰণ পাঠ্যক্ৰম মোটামুটি পোনপটীয়া হ’ব লাগে আৰু মূল মূল্য সংযোজন হৈছে শিশুসকলক বিদ্যালয়ৰ বিষয় বা ঘৰুৱা কামৰ ওপৰত পথ প্ৰদৰ্শন কৰিবলৈ উপস্থিত থকা।
+আপোনাৰ চখটোক ব্যৱসায়লৈ ৰূপান্তৰিত কৰক।
+নিজৰ ৱেবচাইট বা ব্লগ আৰম্ভ কৰক আৰু ৱেবচাইট বা ব্লগত বিজ্ঞাপন বিক্ৰী কৰি ধন উপাৰ্জন কৰক।
+যদি আপুনি কুকুৰৰ মালিক তেন্তে কুকুৰ খোজ কঢ়াৰ ব্যৱসায় আৰম্ভ কৰক।"
+8066,general_qa,Why do humans play sports?,"Humans play sports for a variety of reasons.  Some do it for the thrill of competition, others do it purely for fun, while others still play sports to stay healthy and fit.",মানুহে কিয় খেল খেলে?,"মানুহে বিভিন্ন কাৰণত খেলা-ধূলা কৰে।  কোনোৱে প্ৰতিযোগিতাৰ ৰোমাঞ্চৰ বাবে কৰে, কোনোৱে বিশুদ্ধভাৱে মজাৰ বাবে কৰে, আন কোনোৱে এতিয়াও সুস্থ আৰু ফিট হৈ থাকিবলৈ খেলা-ধূলা কৰে।"
+2210,brainstorming,What are some common types of lettuce used in salad and other dishes?,"Common types of lettuce used in salads and other dishes include iceberg lettuce, butter lettuce, red leaf lettuce, green lettuce, frisee, endive, escarole, arugula, spring mix, and baby kale.",চালাড আৰু অন্যান্য খাদ্যত ব্যৱহাৰ কৰা কিছুমান সাধাৰণ ধৰণৰ বিলাহী কি কি?,"চালাড আৰু অন্যান্য খাদ্যত ব্যৱহাৰ কৰা সাধাৰণ ধৰণৰ বিলাহী হ’ল আইচবাৰ্গ লেটুচ, বাটাৰ লেটুচ, ৰঙা পাতৰ বিলাহী, সেউজীয়া বিলাহী, ফ্ৰিচি, এণ্ডিভ, এস্কাৰল, আৰুগুলা, স্প্ৰিং মিক্স, আৰু বেবী কেল।"
+3006,open_qa,What is the difference between its and it's?,"Its (without an apostrophe) indicates possession. Contrary to common possession rules in English, the apostrophe is dropped in its. 
+
+It's is a contraction, a shortened form of it is or it has.",ইয়াৰ আৰু ইয়াৰ মাজত পাৰ্থক্য কি?,"ইয়াৰ (এপষ্ট্ৰফ অবিহনে) দখলৰ ইংগিত দিয়ে। ইংৰাজীত সাধাৰণ দখলৰ নিয়মৰ বিপৰীতে এপষ্ট্ৰফটো ইয়াৰ... 
+
+ই এটা সংকোচন, ইয়াৰ এটা চুটি ৰূপ হৈছে বা আছে।"
+4542,open_qa,What is rain good for?,"Rain comes from the sky by ocean and land water evaporating into the clouds.  When these nimbus clouds move to land, and the the rain in them is gets too heavy the rain will fall to the ground.  Rain is needed for humans, animals, and plants.  Purified rain water helps humans to stay hydrated, animals to grow, and plants to grow to make food for humans and animals.  Rain also helps with cleaning out pollution from the air because pollution particles stick to the rain and then it falls to the ground.",বৰষুণ কিহৰ বাবে ভাল?,"আকাশৰ পৰা বৰষুণ আহে সাগৰ আৰু স্থলজ পানী বাষ্পীভৱন হৈ ডাৱৰলৈ।  যেতিয়া এই নিম্বছ ডাৱৰবোৰ স্থলভাগলৈ গতি কৰিব, আৰু ইহঁতৰ বৰষুণ বেছি হ’ব তেতিয়া বৰষুণ মাটিত পৰিব।  মানুহ, জীৱ-জন্তু, উদ্ভিদৰ বাবে বৰষুণৰ প্ৰয়োজন।  বিশুদ্ধ বৰষুণৰ পানীয়ে মানুহক জলসিঞ্চিত হৈ থকাত সহায় কৰে, জীৱ-জন্তুৰ বৃদ্ধিত সহায় কৰে আৰু গছ-গছনি বৃদ্ধি কৰি মানুহ আৰু জীৱ-জন্তুৰ বাবে খাদ্য তৈয়াৰ কৰে।  বৰষুণে বায়ুৰ পৰা প্ৰদূষণ পৰিষ্কাৰ কৰাত সহায় কৰে কাৰণ প্ৰদূষণৰ কণাবোৰ বৰষুণৰ লগত লাগি থাকে আৰু তাৰ পিছত মাটিত পৰে।"
+5061,open_qa,Name some famous basketball players from the 1960's and 1970's,"Oscar Robertson, George Mikan, John Havlicek, Bill Russell, Wilt Chamberlain, and Bill Bradley are all examples of outstanding basketball players from the early days of the National Basketball Association.",১৯৬০ আৰু ১৯৭০ চনৰ কেইজনমান বিখ্যাত বাস্কেটবল খেলুৱৈৰ নাম লিখা,"অস্কাৰ ৰবাৰ্টছন, জৰ্জ মিকান, জন হাভলিচেক, বিল ৰাছেল, উইল্ট চেম্বাৰলেন, বিল ব্ৰেডলি আদি সকলোৱেই নেশ্যনেল বাস্কেটবল এছ’চিয়েশ্যনৰ প্ৰথম দিনৰ অসাধাৰণ বাস্কেটবল খেলুৱৈৰ উদাহৰণ।"
+12848,creative_writing,How do you do a shuffle ball change tap move?,"First, shuffle with your right foot, step back with on to the ball of your right foot.  Next, stomp with your whole left foot.  Repeat.",শ্বাফেল বল চেঞ্জ টেপ মুভ কেনেকৈ কৰিব?,"প্ৰথমে সোঁ ভৰিৰে শ্বাফেল কৰক, সোঁ ভৰিৰ বলটোৰ ওপৰত পিছলৈ খোজ দিয়ক।  ইয়াৰ পিছত গোটেই বাওঁ ভৰিখনেৰে ষ্টম্প কৰক।  পুনৰাবৃত্তি।"
+5884,general_qa,What are some easy and tasty dinner recipes I can make tonight?,"One easy and tasty dinner you can make is beef or fish tacos. You can assemble tortillas and toppings like cheese, sour cream, avocado, and onions.
+Another easy dinner is baked fish with vegetables, of which there are lots of variations. You can make baked salmon with asparagus or baked tilapia with brussels sprouts.
+Finally, pasta can be an easy and tasty dinner. Simply choose your pasta shape, a jar of pasta sauce, and a protein and some veggies to toss into the sauce.",আজি ৰাতি মই বনাব পৰা কিছুমান সহজ আৰু সোৱাদযুক্ত ৰাতিৰ আহাৰ ৰেচিপি কি কি?,"আপুনি বনাব পৰা এটা সহজ আৰু সোৱাদযুক্ত ৰাতিৰ আহাৰ হ’ল গৰুৰ মাংস বা মাছৰ টেকো। আপুনি টৰ্টিলা আৰু টপিং যেনে পনিৰ, টক ক্ৰীম, এভোকেডো, আৰু পিঁয়াজ একত্ৰিত কৰিব পাৰে।
+আন এটা সহজ ৰাতিৰ আহাৰ হ’ল শাক-পাচলিৰ সৈতে বেকড মাছ, যাৰ বহুত ভিন্নতা আছে। শতমূলৰ সৈতে বেকড ছালমন বা ব্ৰাছেলছ স্প্ৰাউটৰ সৈতে বেকড টিলাপিয়া বনাব পাৰে।
+শেষত পাস্তা সহজ আৰু সোৱাদযুক্ত ৰাতিৰ আহাৰ হ’ব পাৰে। কেৱল আপোনাৰ পাস্তাৰ আকৃতি, পাস্তাৰ চচৰ এটা জাৰ, আৰু চচত টছ কৰিবলৈ এটা প্ৰটিন আৰু কিছুমান শাক-পাচলি বাছি লওক।"
+9946,brainstorming,Give me a bulleted list of the last 10 Major League Baseball world series champions.,"2022 Houston Astros
+2021 Atlanta Braves
+2020 Los Angeles Dodgers
+2019 Washington Nationals
+2018 Boston Red Sox
+2017 Houston Astros
+2016 Chicago Cubs
+2015 Kansas City Royals
+2014 San Francisco Giants
+2013 Boston Red Sox",যোৱা ১০ জন মেজৰ লীগ বেছবল বিশ্ব ছিৰিজৰ চেম্পিয়নৰ বুলেটযুক্ত তালিকা এখন দিয়ক।,"২০২২ চনৰ হিউষ্টন এষ্ট্ৰ’ছ
+২০২১ চনৰ আটলান্টা ব্ৰেভছ
+২০২০ লছ এঞ্জেলছ ডজাৰ্ছ
+২০১৯ ৱাশ্বিংটন নেচনেলছ
+২০১৮ বষ্টন ৰেড ছক্স
+২০১৭ চনৰ হিউষ্টন এষ্ট্ৰ’ছ
+২০১৬ চনৰ চিকাগো কাবছ
+২০১৫ চনৰ কানছাছ চিটি ৰয়েলছ
+২০১৪ চনৰ ছান ফ্ৰান্সিস্কো জায়েন্টছ
+২০১৩ বষ্টন ৰেড ছক্স"
+8430,open_qa,How many planets are there in the Solar System ?,"As of 2023, there are 8 planets in the Solar system :
+- Mercury
+- Venus
+- Earth
+- Mars
+- Jupiter
+- Saturn
+- Uranus
+- Neptune
+Up until 2006, Pluto was considered the 9th planet before being reclassified as a ""dwarf planet"" by the International Astronomical Union (IAU).",সৌৰজগতত কিমান গ্ৰহ আছে ?,"২০২৩ চনৰ হিচাপত সৌৰজগতত ৮টা গ্ৰহ আছে :
+- বুধ গ্ৰহ
+- শুক্ৰ
+- পৃথিৱী
+- মংগল গ্ৰহ
+- বৃহস্পতি
+- শনি
+- ইউৰেনাছ
+- নেপচুন
+২০০৬ চনলৈকে আন্তঃৰাষ্ট্ৰীয় জ্যোতিৰ্বিজ্ঞান সংঘই (IAU) প্লুটোক ""বামন গ্ৰহ"" হিচাপে পুনৰ শ্ৰেণীভুক্ত কৰাৰ পূৰ্বে প্লুটোক নৱম গ্ৰহ বুলি গণ্য কৰা হৈছিল।"
+2819,open_qa,What is powerlifting?,"Powerlifting is a strength sport which consists of having three attempts at lifting a maximal weight on three separate lifts using a barbell with weight plates. The three lifts are typically the squat, deadlift and bench press.",পাৱাৰলিফটিং কি?,"পাৱাৰলিফটিং হৈছে শক্তিৰ খেল যিটোত ওজন প্লেটৰ সৈতে বাৰবেল ব্যৱহাৰ কৰি তিনিটা পৃথক লিফ্টত সৰ্বোচ্চ ওজন তুলিবলৈ তিনিটা প্ৰচেষ্টা কৰা হয়। তিনিটা লিফ্ট সাধাৰণতে স্কুৱেট, ডেডলিফ্ট আৰু বেঞ্চ প্ৰেছ।"
+816,brainstorming,What are some good body weight exercises for core and abs?,"Good body weight exercises that strengthen the core and abs are crunches, bicycle crunches, side v-ups, sit ups, planks, dead bugs, and wheel pose.",কোৰ আৰু এবছৰ বাবে শৰীৰৰ ওজনৰ ভাল ব্যায়াম কি কি?,"কোৰ আৰু এবছ শক্তিশালী কৰা ভাল শৰীৰৰ ওজনৰ ব্যায়াম হ’ল ক্ৰাঞ্চ, চাইকেল ক্ৰাঞ্চ, চাইড ভি-আপ, চিট আপ, প্লেংক, ডেড বাগ, আৰু হুইল প’জ।"
+5375,open_qa,How do you make a Gin Martini?,"Pick your favorite Gin.   Combine One and two-thirds ounces of Gin and two-thirds dry vermouth with ice in a cocktail mixer.   Shake vigorously and strain into a martini glass.   Some folks prefer that the glass is chilled.   Often a Gin Martini will include an Olive.   If your guests prefer the martini to be ""dirty"", add olive brine ( juice).    Enjoy",জিন মাৰ্টিনি কেনেকৈ বনাব?,"আপোনাৰ প্ৰিয় Gin বাছি লওক।   ককটেল মিক্সাৰত এক আৰু দুই তৃতীয়াংশ আউন্স জিন আৰু দুই তৃতীয়াংশ শুকান ভাৰমাউথ বৰফৰ সৈতে মিহলাই লওক।   জোৰেৰে জোকাৰি মাৰ্টিনি গ্লাছত চেকি লওক।   কিছুমান মানুহে গিলাচটো ঠাণ্ডা হোৱাটো পছন্দ কৰে।   প্ৰায়ে এটা জিন মাৰ্টিনিত এটা অলিভ অন্তৰ্ভুক্ত হ’ব।   যদি আপোনাৰ অতিথিসকলে মাৰ্টিনি ""লেতেৰা"" হোৱাটো পছন্দ কৰে, তেন্তে অলিভ ব্ৰাইন ( ৰস) যোগ কৰক।    ফূৰ্তি কৰক"
+14692,brainstorming,What are the top 7 national parks in the United States?,"Top national parks in the US are as follows:
+- Yosemite National Park
+- Grand Canyon National Park
+- Yellowstone National Park
+- Glacier National Park
+- Zion National Park
+- Grand Teton National Park
+- Bryce Canyon National Park",আমেৰিকাৰ শীৰ্ষ ৭ খন ৰাষ্ট্ৰীয় উদ্যান কি কি?,"আমেৰিকাৰ শীৰ্ষ ৰাষ্ট্ৰীয় উদ্যানসমূহ হ’ল-
+- Yosemite জাতীয় উদ্যান
+- গ্ৰেণ্ড ক্যানিয়ন ৰাষ্ট্ৰীয় উদ্যান
+- ইয়েলোষ্টোন ৰাষ্ট্ৰীয় উদ্যান
+- হিমবাহ ৰাষ্ট্ৰীয় উদ্যান
+- জিয়ন ৰাষ্ট্ৰীয় উদ্যান
+- গ্ৰেণ্ড টেটন ৰাষ্ট্ৰীয় উদ্যান
+- ব্ৰাইচ ক্যানিয়ন ৰাষ্ট্ৰীয় উদ্যান"
+10892,creative_writing,Provide a possible jurisdiction section for a federal civil rights complaint leaving blanks for the location.,"This is a civil rights complaint arising out of the county of _______ within the state of _______. This complaint sets forth causes of action under Title 42 SS 1981, 1982, 1983, 1985, 1986. The Plaintiff will show that her ability to engage in a contractual agreement was infringed upon by a private corporation conspiring with state actors acting under color of state law in violation of the aforementioned federal statutes. These facts give this honorable court jurisdiction over the matter.",স্থানৰ বাবে খালী ঠাই এৰি ফেডাৰেল নাগৰিক অধিকাৰ অভিযোগৰ বাবে এটা সম্ভাৱ্য অধিকাৰক্ষেত্ৰৰ অংশ প্ৰদান কৰক।,"এইটো _______ ৰাজ্যৰ ভিতৰত _______ কাউন্টিৰ পৰা উদ্ভৱ হোৱা নাগৰিক অধিকাৰৰ অভিযোগ। এই অভিযোগত টাইটেল ৪২ এছ এছ ১৯৮১, ১৯৮২, ১৯৮৩, ১৯৮৫, ১৯৮৬ৰ অধীনত ব্যৱস্থা গ্ৰহণৰ কাৰণ উল্লেখ কৰা হৈছে। বাদীয়ে দেখুৱাব যে তেওঁৰ চুক্তিবদ্ধ চুক্তিত লিপ্ত হোৱাৰ ক্ষমতা পূৰ্বতে উল্লেখ কৰা ফেডাৰেল বিধিসমূহ উলংঘা কৰি ৰাজ্যিক আইনৰ ৰঙৰ অধীনত কাম কৰা ৰাজ্যিক অভিনেতাসকলৰ সৈতে ষড়যন্ত্ৰ কৰা এটা ব্যক্তিগত নিগমে উলংঘা কৰিছিল। এই তথ্যসমূহে এই সন্মানীয় আদালতৰ অধিকাৰ প্ৰদান কৰে বিষয়টোৰ ওপৰত।"
+10429,general_qa,Why do people like cats?,"People like cats because they do their own thing, they are very independent and have strong personalities, according to cat lovers.",মানুহে মেকুৰী কিয় ভাল পায়?,"মানুহে মেকুৰীক ভাল পায় কাৰণ ই নিজৰ কাম কৰে, ই অতি স্বাধীন আৰু শক্তিশালী ব্যক্তিত্বৰ বুলি মেকুৰী প্ৰেমীসকলে কয়।"
+8495,open_qa,Which Dutch actor was named the Best Dutch Actor of the Century in 1999?,The Dutch actor who was named the Best Dutch Actor of the Century in 1999 was Jeroen Krabbe.,১৯৯৯ চনত কোনজন ডাচ অভিনেতাক শতিকাৰ শ্ৰেষ্ঠ ডাচ অভিনেতা হিচাপে নিৰ্বাচিত হৈছিল?,১৯৯৯ চনত শতিকাৰ শ্ৰেষ্ঠ ডাচ অভিনেতা হিচাপে নিৰ্বাচিত হোৱা ডাচ অভিনেতাজন আছিল জেৰ’ন ক্ৰাবে।
+9288,classification,"Classify the movies based on their original language.
+Bommarillu, Zeher, Lagaan, Karthikeya, Magadheera, PK","Telegu - Karthikeya, Bommarillu, Magadheera
+Hindi - Zeher, Lagaan, PK","চিনেমাবোৰৰ মূল ভাষাৰ ওপৰত ভিত্তি কৰি শ্ৰেণীবিভাজন কৰক।
+বোম্মাৰিল্লু, জেহেৰ, লগান, কাৰ্তিকেয়া, মগধেৰা, পি.কে","তেলেগু - কাৰ্তিকেয়া, বোম্মাৰিল্লু, মগধেৰা
+হিন্দী - জেহেৰ, লগান, পি.কে"
+1000,open_qa,What causes a recession?,"A recession is caused when a chain of events, like a line of dominoes, picks up momentum and does not stop until the economy shrinks. Each event is connected to something that happened before and something that will happen in the future. If the price of a hamburger goes up, you might stop buying hamburgers. This would impact a restaurant, and that would impact a server. There are many interconnected chains like this throughout the economy.",মন্দাৱস্থাৰ কাৰণ কি?,"মন্দাৱস্থাৰ সৃষ্টি হয় যেতিয়া ডমিনোৰ ৰেখাৰ দৰে পৰিঘটনাৰ শৃংখলে গতি লাভ কৰে আৰু অৰ্থনীতি সংকুচিত নোহোৱালৈকে বন্ধ নহয়। প্ৰতিটো পৰিঘটনা আগতে ঘটা কিবা এটা আৰু ভৱিষ্যতে হ’বলগীয়া কিবা এটাৰ সৈতে জড়িত। যদি হেমবাৰ্গাৰৰ দাম বৃদ্ধি পায় তেন্তে আপুনি হয়তো হেমবাৰ্গাৰ কিনা বন্ধ কৰিব। ইয়াৰ ফলত এটা ৰেষ্টুৰেণ্টত প্ৰভাৱ পৰিব, আৰু ইয়াৰ প্ৰভাৱ এটা চাৰ্ভাৰত পৰিব। সমগ্ৰ অৰ্থনীতিতে এনেধৰণৰ বহুতো আন্তঃসংলগ্ন শৃংখল আছে।"
+12095,brainstorming,Why Bollywood is so famous,Because of all famous actor and female actor and their famous Bollywood movies which earns billions of Rupees,বলীউড কিয় ইমান বিখ্যাত,কাৰণ সকলো বিখ্যাত অভিনেতা আৰু মহিলা অভিনেতা আৰু তেওঁলোকৰ বিখ্যাত বলীউড চিনেমা যিয়ে কোটি কোটি টকা উপাৰ্জন কৰে
+10663,creative_writing,What are modifiers in English?,"A word, especially an adjective or noun used attributively, that restricts or adds to sense of a head noun",ইংৰাজীত মডিফায়াৰ কি কি?,"বিশেষকৈ বৈশিষ্ট্যগতভাৱে ব্যৱহৃত বিশেষণ বা বিশেষ্য, যিয়ে মূৰৰ বিশেষ্যৰ অৰ্থক বাধা দিয়ে বা যোগ কৰে"
+8485,general_qa,How many bridges are in the Florida Keys?,"A modern wonder, the 113 miles of roadway from Key Largo to Key West incorporates an astonishing 42 bridges leapfrogging from key to key in a series of giant arches of concrete and steel over the open waters of the Atlantic Ocean, Florida Bay and the Gulf of Mexico.",ফ্ল’ৰিডা কিজত কিমানখন দলং আছে?,"আধুনিক আশ্চৰ্য্য, কী লাৰ্জোৰ পৰা কী ৱেষ্টলৈকে ১১৩ মাইল দৈৰ্ঘ্যৰ পথটোত আটলাণ্টিক মহাসাগৰ, ফ্ল’ৰিডা উপসাগৰ আৰু মেক্সিকো উপসাগৰৰ মুকলি পানীৰ ওপৰত কংক্ৰিট আৰু তীখাৰ বিশাল তোৰণৰ শৃংখলাত চাবিৰ পৰা চাবিলৈ জাঁপ মাৰি থকা আচৰিত ধৰণৰ ৪২খন দলং সন্নিবিষ্ট কৰা হৈছে।"
+11044,general_qa,What are the steps I should take to become a data engineer for absolute beginner?,"1. Learn about Database systems and how data is store. (Get to know some history too of early Database Management Systems (DBMS))
+
+2. Learn SQL. 
+
+3. Learn tuning and how to write efficient queries
+
+4. Learn Python.
+
+5. Learn a distributed data processing framework like Spark.
+
+6. Do some personal projects.",এবছল্ট বিগিনাৰৰ বাবে ডাটা ইঞ্জিনিয়াৰ হ’বলৈ মই কি কি পদক্ষেপ ল’ব লাগে?,"1. ডাটাবেইচ চিস্টেমসমূহৰ বিষয়ে আৰু ডাটা কেনেকৈ সংৰক্ষণ কৰা হয় তাৰ বিষয়ে জানি লওক। (প্ৰাথমিক ডাটাবেইচ ব্যৱস্থাপনা ব্যৱস্থাপ্ৰণালী (DBMS)ৰ কিছু ইতিহাসও জানি লওক)
+
+২/ SQL শিকিব। 
+
+৩/ টিউনিং আৰু কেনেকৈ দক্ষ প্ৰশ্ন লিখিব লাগে শিকিব
+
+৪/ পাইথন শিকিব।
+
+৫) স্পাৰ্কৰ দৰে এটা বিতৰণ কৰা ডাটা প্ৰচেছিং ফ্ৰেমৱৰ্ক শিকিব।
+
+৬/ কিছুমান ব্যক্তিগত প্ৰজেক্ট কৰক।"
+5582,creative_writing,Why is Utah a top destination for skiing,"Utah is a top destination for all types of snow based activities including skiing, snowboarding, cross country skiing and snowmobiling.  Utah snowstorms produce some of the best snow in the country based on Utah's average snow density, resulting from quick-change temperature fluctuations.  
+
+Utah is home to big mountains, thousands of acres of skiable terrain, and everything from top rated ski resorts to small local hills.  Utah's most visited ski resorts include: Snowbird, Deer Valley, Park City, Alta and Snowbasin.",স্কিইঙৰ বাবে ইউটা কিয় শীৰ্ষ গন্তব্যস্থান,"স্কিইং, স্নোবৰ্ডিং, ক্ৰছ কান্টি স্কিইং আৰু স্নোমোবাইলিংকে ধৰি সকলো ধৰণৰ স্নো ভিত্তিক কাৰ্য্যকলাপৰ বাবে ইউটা শীৰ্ষ গন্তব্যস্থান।  উটাহৰ গড় বৰফৰ ঘনত্বৰ ওপৰত ভিত্তি কৰি উটাহৰ বৰফৰ ধুমুহাই দেশৰ কিছুমান উত্তম বৰফ উৎপন্ন কৰে, যিটো উষ্ণতাৰ দ্ৰুত পৰিৱৰ্তনৰ উঠা-নমাৰ ফলত হয়।  
+
+উটাহত ডাঙৰ ডাঙৰ পাহাৰ, হাজাৰ হাজাৰ একৰ স্কি কৰিব পৰা ভূখণ্ড, আৰু শীৰ্ষ ৰেটিং পোৱা স্কি ৰিজৰ্টৰ পৰা আৰম্ভ কৰি সৰু সৰু স্থানীয় পাহাৰলৈকে সকলো আছে।  উটাহৰ আটাইতকৈ বেছি ভ্ৰমণ কৰা স্কি ৰিজৰ্টসমূহৰ ভিতৰত আছে: স্নোবাৰ্ড, ডিয়ৰ ভেলী, পাৰ্ক চিটি, আলটা আৰু স্নোবেচিন।"
+13576,brainstorming,Name five countries in the Southern Hemisphere,"Australia, New Zealand, Argentina, Zimbabwe and South Africa are countries in the Southern Hemisphere.",দক্ষিণ গোলাৰ্ধৰ পাঁচখন দেশৰ নাম লিখা,"অষ্ট্ৰেলিয়া, নিউজিলেণ্ড, আৰ্জেণ্টিনা, জিম্বাবুৱে আৰু দক্ষিণ আফ্ৰিকা দক্ষিণ গোলাৰ্ধৰ দেশ।"
+5263,open_qa,Why is the Pacific ocean typically cold off of the West Coast of the United States?,"The primary ocean current along the West Coast of the United States is often referred to as the ""California Current"" and follows a clockwise pattern, bringing cold water from the Gulf of Alaska southeasterly, where it eventually meets the beaches of Washington, Oregon and California.
+The further south you go typically the warmer it gets so while surfers may be out in a thick wetsuit in June in San Francisco you may well see surfers and swimmers from Santa Barbara southward in shorts or a spring suit.",আমেৰিকাৰ পশ্চিম উপকূলৰ ওচৰত প্ৰশান্ত মহাসাগৰ সাধাৰণতে ঠাণ্ডা কিয়?,"আমেৰিকাৰ পশ্চিম উপকূলৰ প্ৰাথমিক সাগৰীয় প্ৰবাহক প্ৰায়ে ""কেলিফৰ্ণিয়া কাৰেণ্ট"" বুলি কোৱা হয় আৰু ই ঘড়ীৰ কাঁটাৰ দিশত অনুসৰণ কৰে, আলাস্কা উপসাগৰৰ পৰা ঠাণ্ডা পানী দক্ষিণ-পূব দিশলৈ আনে, য'ত ই শেষত ৱাশ্বিংটন, অৰেগন আৰু কেলিফৰ্ণিয়াৰ বিলৰ সৈতে মিলি যায়।
+আপুনি যিমানেই দক্ষিণলৈ যায় সিমানেই উষ্ণ হয় গতিকে জুন মাহত ছান ফ্ৰান্সিস্কোত চাৰ্ফাৰসকলে ডাঠ ৱেটছুট পিন্ধি ওলাই আহিব পাৰে যদিও আপুনি চান্টা বাৰ্বাৰাৰ পৰা দক্ষিণ দিশলৈ চাৰ্ফাৰ আৰু সাঁতোৰবিদসকলক শ্বৰ্ট বা বসন্তকালীন চুট পিন্ধি দেখা পাব পাৰে।"
+6421,general_qa,What’s so interesting about Pokemon Go?,"Pokemon Go is so interesting because I can walk around (or even drive around) to catch a rich variety of Pokemons almost everywhere. Moreover, there are people playing the game around the globe, so when I want to battle, I can do it even in another country! However, most importantly, Pokemon Go is one of my son's favorite game. We often play it together and talk about it together.",পাবজিৰ বিষয়ে ইমান আকৰ্ষণীয় কি?,"পাবজি ইমান আকৰ্ষণীয় কাৰণ মই খোজ কাঢ়ি ঘূৰি ফুৰিব পাৰো (বা আনকি গাড়ী চলাব পাৰো) প্ৰায় সকলোতে বিভিন্ন ধৰণৰ পাবজি ধৰিব পাৰো। তদুপৰি সমগ্ৰ বিশ্বতে এই খেল খেলি থকা মানুহ আছে, গতিকে যেতিয়া মই যুদ্ধ কৰিব বিচাৰো, তেতিয়া মই আন এখন দেশতো কৰিব পাৰো! অৱশ্যে আটাইতকৈ ডাঙৰ কথাটো হ’ল পাবজি মোৰ ল’ৰাৰ অন্যতম প্ৰিয় গেম। আমি প্ৰায়ে একেলগে খেলো আৰু একেলগে কথা পাতো।"
+4009,brainstorming,List as many types of craft beer as you can,"IPA, pale ale, wheat beer, lager, pilsner, stout, porter, brown ale, sour, saison, red ale, imperial stout, mild ale, english special bitter, milkshake IPA, sour IPA, cream ale",যিমান পাৰে সিমান প্ৰকাৰৰ ক্ৰাফ্ট বিয়েৰৰ তালিকাভুক্ত কৰক,"আইপিএ, পেল এল, ঘেঁহুৰ বিয়েৰ, লেগাৰ, পিলছনাৰ, ষ্টাউট, পৰ্টাৰ, ব্ৰাউন এল, টেঙা, saison, ৰেড এল, ইম্পেৰিয়েল ষ্টাউট, মৃদু এল, ইংৰাজী বিশেষ তিতা, মিল্কশ্বেক আইপিএ, টক আইপিএ, ক্ৰীম এল"
+1005,open_qa,What is the national day of Germany?,"The National Day of Germany is called German Unity Day. It is celebrated on 3 October as a public holiday. This day commemorates the reunification of West and East Germany after which since the end of second world war in 1945, Federal Republic of Germany existed as a single German state.",জাৰ্মানীৰ ৰাষ্ট্ৰীয় দিৱস কি?,জাৰ্মানীৰ ৰাষ্ট্ৰীয় দিৱসক জাৰ্মান ঐক্য দিৱস বুলি কোৱা হয়। ৩ অক্টোবৰত চৰকাৰী বন্ধ হিচাপে পালন কৰা হয়। এই দিনটোত পশ্চিম আৰু পূব জাৰ্মানীৰ পুনৰ একত্ৰীকৰণৰ স্মৃতিচাৰণ কৰা হয় যাৰ পিছত ১৯৪৫ চনত দ্বিতীয় বিশ্বযুদ্ধৰ অন্ত পৰাৰ পিছৰে পৰা ফেডাৰেল ৰিপাব্লিক অৱ জাৰ্মানীয়ে একক জাৰ্মান ৰাষ্ট্ৰ হিচাপে অস্তিত্ব লাভ কৰিছিল।
+5616,open_qa,What is the Norwood scale used for?,It is used to classify the stages of male pattern baldness. The scale is divided into seven stages.,নৰ্উড স্কেল কিহৰ বাবে ব্যৱহাৰ কৰা হয়?,ইয়াক পুৰুষৰ আৰ্হিৰ টান হোৱাৰ পৰ্যায়সমূহ শ্ৰেণীভুক্ত কৰিবলৈ ব্যৱহাৰ কৰা হয়। স্কেলখন সাতটা পৰ্যায়ত ভাগ কৰা হৈছে।
+5507,classification,"Tell me whether each of these countries is an island or not: Iceland, New Zealand, Chad, Nepal, Cuba, Madagascar","Iceland: Island
+New Zealand: Island
+Chad: Not an Island
+Nepal: Not an Island
+Cuba: Island
+Madagascar: Island","এই দেশবোৰৰ প্ৰতিখনেই দ্বীপ নে নহয় কওকচোন: আইচলেণ্ড, নিউজিলেণ্ড, চাড, নেপাল, কিউবা, মাদাগাস্কাৰ","আইচলেণ্ড: দ্বীপ
+নিউজিলেণ্ড: দ্বীপ
+চাড: এটা দ্বীপ নহয়
+নেপাল: দ্বীপ নহয়
+কিউবা: দ্বীপ
+মাদাগাস্কাৰ: দ্বীপ"
+5683,open_qa,What is the best way to build relationships?,"The best way to build relationships is to show people your most true authentic self.  Communicate clearly and honestly with integrity.  Show that you care for those people that you have strong relationships with by listening to them, giving honest opinions, and sharing your experiences openly with them.",সম্পৰ্ক গঢ়ি তোলাৰ উত্তম উপায় কি?,"সম্পৰ্ক গঢ়ি তোলাৰ আটাইতকৈ উত্তম উপায় হ’ল মানুহক আপোনাৰ আটাইতকৈ প্ৰকৃত প্ৰামাণিক স্বৰূপটো দেখুৱাই দিয়া।  সততাৰে স্পষ্ট আৰু সৎভাৱে যোগাযোগ কৰক।  যিসকল লোকৰ লগত আপোনাৰ শক্তিশালী সম্পৰ্ক আছে, তেওঁলোকৰ কথা শুনি, সৎ মতামত দি আৰু তেওঁলোকৰ সৈতে আপোনাৰ অভিজ্ঞতা মুকলিকৈ ভাগ-বতৰা কৰি দেখুৱাওক যে আপুনি তেওঁলোকৰ প্ৰতি যত্ন লয়।"
+1843,brainstorming,Who are some of the most influential innovators of all time?,"Thomas Edison.
+Steve Jobs
+Nikola Tesla
+Bill Gates
+Benjamin Franklin
+Leonardo Da Vinci
+Alexander Graham Bell
+Sandford Fleming",সৰ্বকালৰ কিছুমান প্ৰভাৱশালী উদ্ভাৱক কোন?,"থমাছ এডিচন।
+ষ্টিভ জবছ
+নিকোলা টেছলা
+বিল গেটছ
+বেঞ্জামিন ফ্ৰেংকলিন
+লিওনাৰ্ডো ডা ভিঞ্চি
+আলেকজেণ্ডাৰ গ্ৰেহাম বেল
+ছেণ্ডফোৰ্ড ফ্লেমিং"
+10965,general_qa,What does a healthy morning routine look like?,"Here's an example of a healthy morning routine. You wake up at least an hour or two before your obligations begin. You start your day with a meditation practice so that you can clear your mind and focus on your intentions for the day. Then you spend at least 30 minutes on exercise. After working up a sweat, you take a shower and go through your morning getting-ready routine. You prepare coffee and breakfast, and read or spend time with a loved one as you eat. Then you begin your duties for the day.",ৰাতিপুৱাৰ সুস্থ ৰুটিন কেনেকুৱা দেখা যায়?,"ৰাতিপুৱাৰ স্বাস্থ্যসন্মত ৰুটিনৰ উদাহৰণ দিলোঁ। আপোনাৰ বাধ্যবাধকতা আৰম্ভ হোৱাৰ কমেও এঘণ্টা বা দুঘণ্টা আগতেই আপুনি সাৰ পায়। আপুনি আপোনাৰ দিনটো ধ্যান অনুশীলনৰ দ্বাৰা আৰম্ভ কৰে যাতে আপুনি আপোনাৰ মনটো পৰিষ্কাৰ কৰিব পাৰে আৰু দিনটোৰ বাবে আপোনাৰ উদ্দেশ্যত মনোনিৱেশ কৰিব পাৰে। তাৰ পিছত আপুনি কমেও ৩০ মিনিট সময় ব্যায়ামত ব্যয় কৰে। ঘাম এটা কাম কৰাৰ পিছত আপুনি গা ধুই ৰাতিপুৱাৰ সাজু হোৱাৰ ৰুটিনৰ মাজেৰে পাৰ হয়। আপুনি কফি আৰু ব্ৰেকফাষ্ট প্ৰস্তুত কৰে, আৰু খাই থাকোঁতে পঢ়ে বা আপোনজনৰ লগত সময় কটায়। তাৰ পিছত আপুনি দিনটোৰ বাবে নিজৰ কৰ্তব্য আৰম্ভ কৰে।"
+1420,classification,"Classify each of the following as either a chip or a cracker: Goldfish, Wheat Thins, Pringles, Doritos, Cheez-Its, Lays, Ruffles","Goldfish: Cracker
+Wheat Thins: Cracker
+Pringles: Chip
+Doritos: Chip
+Cheez-Its: Cracker
+Lays: Chip
+Ruffles: Chip","তলত দিয়া প্ৰতিটোকে চিপ বা ক্ৰেকাৰ হিচাপে শ্ৰেণীভুক্ত কৰক: গোল্ডফিছ, হুইট থিন্স, প্ৰিংগলছ, ডৰিটছ, চীজ-ইটছ, লেইছ, ৰাফেলছ","সোণৰ মাছ: ক্ৰেকাৰ
+ঘেঁহু পাতল: ক্ৰেকাৰ
+প্ৰিংগলছ: চিপ
+ডৰিটছ: চিপ
+চীজ-ইটছ: ক্ৰেকাৰ
+লেইছ: চিপ
+ৰাফেলছ: চিপ"
+12191,brainstorming,Let me know some different ways that someone can get healthier.,"Healthy habits are incremental, so making small changes every day can make a difference over time. Some ideas in which to be healthier include drinking more water each day, as most people do not consume enough water. You could also try to increase your activity and maybe schedule 30 minutes of cardiovascular exercise each day. Try to eat more whole-foods that include fruit and vegetables and avoid processed foods and of course, at least 7 hours of sleep each night is important for full recovery.",কোনোবাই সুস্থ হ’ব পৰাকৈ কিছুমান ভিন্ন উপায় জনাওক।,"স্বাস্থ্যকৰ অভ্যাসবোৰ ক্ৰমান্বয়ে বৃদ্ধি পোৱা, গতিকে প্ৰতিদিনে সৰু সৰু পৰিৱৰ্তন কৰিলে সময়ৰ লগে লগে পৰিৱৰ্তন আহিব পাৰে। স্বাস্থ্যসন্মত হ’বলৈ কিছুমান ধাৰণা হ’ল প্ৰতিদিনে অধিক পানী খোৱা, কিয়নো বেছিভাগ মানুহেই পৰ্যাপ্ত পৰিমাণৰ পানী সেৱন নকৰে। আপুনিও আপোনাৰ কাৰ্যকলাপ বৃদ্ধি কৰিবলৈ চেষ্টা কৰিব পাৰে আৰু হয়তো প্ৰতিদিনে ৩০ মিনিটৰ হৃদযন্ত্ৰৰ ব্যায়ামৰ সময় নিৰ্ধাৰণ কৰিব পাৰে। ফল-মূল আৰু শাক-পাচলিকে ধৰি গোটা খাদ্য বেছিকৈ খাবলৈ চেষ্টা কৰক আৰু প্ৰচেছড খাদ্য পৰিহাৰ কৰক আৰু অৱশ্যেই প্ৰতি নিশা কমেও ৭ ঘণ্টা টোপনি সম্পূৰ্ণ সুস্থ হোৱাৰ বাবে গুৰুত্বপূৰ্ণ।"
+9724,classification,"Classify these as winter or summer sports: beach volleyball, cross country skiing, biathlon, triathlon, kayaking","beach volleyball: summer, cross country skiing: winter, biathlon: winter, triathlon: summer, kayaking: summer","এইবোৰক শীতকালীন বা গ্ৰীষ্মকালীন ক্ৰীড়া হিচাপে শ্ৰেণীভুক্ত কৰক: বিচ ভলীবল, ক্ৰছ কান্টি স্কিইং, বায়থলন, ট্ৰাইএথলন, কয়াকিং","বিচ ভলীবল: গ্ৰীষ্মকালীন, ক্ৰছ কান্ট্ৰী স্কিইং: শীতকালীন, বায়াথলন: শীতকালীন, ট্ৰাইএথলন: গ্ৰীষ্মকালীন, কয়াকিং: গ্ৰীষ্মকাল"
+3690,general_qa,How hard is it to learn how to ski?,"Learning how to ski is moderately hard. Depending on if you learn on your own or hire a professional instructor, you can expect to go skiing at least five to eight times before you feel comfortable on skis. There are also different mountains that offer different terrain which can impact how quickly you pick up skiing. It is advised that beginners stick to ski runs that are labeled as a green circle on any mountain as these are classified as the easiest way down the mountain.",স্কি কৰিবলৈ শিকিবলৈ কিমান কঠিন?,"স্কি কৰিবলৈ শিকাটো মধ্যমীয়া কঠিন। আপুনি নিজাববীয়াকৈ শিকে নে পেছাদাৰী প্ৰশিক্ষক নিয়োগ কৰে তাৰ ওপৰত নিৰ্ভৰ কৰি, আপুনি স্কিত আৰাম অনুভৱ কৰাৰ আগতে কমেও পাঁচৰ পৰা আঠবাৰ স্কিইং কৰিবলৈ যাব বুলি আশা কৰিব পাৰে। ইয়াৰ উপৰিও বিভিন্ন পাহাৰ আছে যিয়ে বিভিন্ন ভূখণ্ড প্ৰদান কৰে যিয়ে আপুনি কিমান সোনকালে স্কিইং লোৱাৰ ওপৰত প্ৰভাৱ পেলাব পাৰে। যিকোনো পাহাৰত সেউজীয়া বৃত্ত বুলি লেবেল লগোৱা স্কি ৰাণত নবীনসকলে আঁঠু লোৱাটো বাঞ্ছনীয় কাৰণ এইবোৰক পাহাৰৰ পৰা নামি অহাৰ আটাইতকৈ সহজ পথ হিচাপে শ্ৰেণীভুক্ত কৰা হয়।"
+13059,creative_writing,Should I go to the beach or mountains for my next vacation?,"We have vacation homes in many locations to fit your needs! You can enjoy warmer temperatures at the beach with beautiful sunsets across the water. Go for a run on the sand and stop by the many local shops and boutiques as you mingle through the day. Are you an adventure seeker? If so, check out our mountain rental homes. You can go mountain biking, hiking, or even skiing, depending on the time of year. A mountain vacation is a bit more of a thrill seeker dream but can be relaxing as well as spending time in nature.",পৰৱৰ্তী ছুটীৰ বাবে সাগৰৰ পাৰলৈ বা পাহাৰলৈ যাব লাগেনে?,"আপোনাৰ প্ৰয়োজন অনুসৰি আমাৰ বহু স্থানত ছুটীৰ ঘৰ আছে! পানীৰ সিপাৰে সুন্দৰ সূৰ্যাস্তৰ সৈতে বিলত উষ্ণ উষ্ণতা উপভোগ কৰিব পাৰি। বালিত দৌৰিবলৈ যাওক আৰু দিনটোৰ ভিতৰত মিলি যোৱাৰ সময়ত বহুতো স্থানীয় দোকান আৰু বুটিকৰ কাষত ৰৈ যাওক। আপুনি এজন দুঃসাহসিক কৰ্মী নেকি? যদি আছে তেন্তে আমাৰ পাহাৰীয়া ভাড়াঘৰবোৰ চাওক। বছৰৰ সময়ৰ ওপৰত নিৰ্ভৰ কৰি মাউণ্টেন বাইকিং, হাইকিং, আনকি স্কিইংও কৰিব পাৰি। পাহাৰৰ ছুটী অলপ বেছি ৰোমাঞ্চ বিচৰা সপোন যদিও প্ৰকৃতিত সময় কটোৱাৰ লগতে জিৰণি ল’ব পাৰে।"
+6525,open_qa,Name five capital cities in the USA.,"Five capital cities in the USA are Tallahassee, Austin, Sacramento, Atlanta, and Raleigh.",আমেৰিকাৰ পাঁচখন ৰাজধানী চহৰৰ নাম লিখা।,"আমেৰিকাৰ পাঁচখন ৰাজধানী চহৰ হ’ল টালাহাচি, অষ্টিন, চেক্ৰেমেণ্টো, আটলান্টা, আৰু ৰেলি।"
+14257,classification,"Which of these are cities and which are countries: Paris, Argentina, Mountain View, Singapore, America, Cape Town","Paris, Mountain View and Cape Town are cities. Argentina and America are countries. Singapore is the name of both a city and a country.","ইয়াৰে কোনখন চহৰ আৰু কোনখন দেশ: পেৰিছ, আৰ্জেণ্টিনা, মাউণ্টেন ভিউ, ছিংগাপুৰ, আমেৰিকা, কেপ টাউন","পেৰিছ, মাউণ্টেন ভিউ আৰু কেপ টাউন চহৰ। আৰ্জেণ্টিনা আৰু আমেৰিকা দেশ। ছিংগাপুৰ হৈছে এখন চহৰ আৰু এখন দেশ দুয়োটাৰে নাম।"
+9099,classification,"Can you help me to categorize these things as either ""expensive"", ""not expensive"", or ""I don't know"": air, gold, rock, rocket and dream.","Air and rock are not expensive, but gold and rocket are expensive. I don't know if dream is expensive or not.","এইবোৰক হয় ""দামী"", ""দামী নহয়"", বা ""মই নাজানো"" বুলি শ্ৰেণীভুক্ত কৰিবলৈ আপুনি মোক সহায় কৰিব পাৰিবনে: বায়ু, সোণ, শিল, ৰকেট আৰু সপোন।",বায়ু আৰু শিল ব্যয়বহুল নহয় যদিও সোণ আৰু ৰকেট ব্যয়বহুল। সপোন ব্যয়বহুল নে নহয় নাজানো।
